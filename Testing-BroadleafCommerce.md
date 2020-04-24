@@ -13,6 +13,8 @@ it is important that they are well tested.
 As of release broadleaf-5.2.15.2-GA, BroadleafCommerce contains over 184,000 lines of code 
 and has over 1.1k forks and 1.4k stars on GitHub.
 
+For more information, please see the [BroadleafCommerce website](https://www.broadleafcommerce.com/).
+
 # Set Up
 
 ## Steps to get BroadleafCommerce up and running
