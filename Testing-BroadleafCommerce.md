@@ -29,12 +29,24 @@ It should say `BUILD SUCCESS` towards the end of the output.
 
 ## Existing Tests
 
-As of release broadleaf-5.2.15.2-GA, there are 488 existing jUnit test cases. 
+As of release broadleaf-5.2.15.2-GA, there are 488 existing jUnit test cases. Many modules have 100% code coverage,
+and many of the missed lines are when logs should be generated in certain modes. However, there are
+some modules that could benefit from additional testing.
 
 ### Running tests
 Running `mvn install` is supposed to run the tests, but it may display that 0 tests were run. 
 Running the same tests with `mvn integration-test` displays a more accurate number of tests.
-It also generates the code coverage for the modules, which can be found under `path-to-module/target/site/jacobo/jacobo-sessions.html` for most modules. Opening the `jacobo-sessions.html` file in a browser provides a simple interface for understanding the code coverage for the module.
+It also generates the code coverage for the modules, which can be found under 
+`path-to-module/target/site/jacobo/jacobo-sessions.html` for most modules. 
+Opening the `jacobo-sessions.html` file in a browser provides a simple interface for understanding the 
+code coverage for the module.
+
+The code coverage is shown in percentages by class or file with aditional data:
+![code coverage summary image](./images/CodeCoverageSummary.png)
+
+Clicking on one of the classes or files shows the code coverage with colorful highlighting
+in a line-by-line view:
+![code coverage line by line image](./images/CodeCoverageLines.png)
 
 # Partitioning
 ## Systematic Functional Testing and Partition Testing
