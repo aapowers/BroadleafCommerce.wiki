@@ -25,7 +25,7 @@ coverage, set a goal for the coverage that we want to reach, and write tests unt
 
 ## Profile Core Service Coverage
 
-This is the current coverage (built using JaCoCo) for the BroadleafCommerce profile core service.
+###### This is the current coverage (built using JaCoCo) for the BroadleafCommerce profile core service.
 
 ![profile coverage before image](images/CodeCoverageProfileBefore.png)
 
