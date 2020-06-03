@@ -62,3 +62,5 @@ that each call is made successfully, and we verify that certain checks happen be
 
 The revised tests can be found on 
 [GitHub](https://github.com/aapowers/BroadleafCommerce/commit/7600dc7d0d2004da036fd295800e9bd1834ea9d4).
+
+#### Next section: [Static Analyzers](https://github.com/aapowers/BroadleafCommerce/wiki/Static-Analyzers)

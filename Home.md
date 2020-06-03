@@ -9,3 +9,5 @@ BroadleafCommerce, an open source e-commerce platform.
 1. [Functional Testing: Functional Models](https://github.com/aapowers/BroadleafCommerce/wiki/Functional-Models)
 1. [Structural Testing](https://github.com/aapowers/BroadleafCommerce/wiki/Structural-(White-Box)-Testing)
 1. [Testable Design and Mocking](https://github.com/aapowers/BroadleafCommerce/wiki/Testable-Design-and-Mocking)
+1. [Static Analyzers](https://github.com/aapowers/BroadleafCommerce/wiki/Static-Analyzers)
+1. [Continuous Integration](https://github.com/aapowers/BroadleafCommerce/wiki/Continuous-Integration)

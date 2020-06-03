@@ -98,4 +98,4 @@ and line coverage from 21% to 72%, covering a total of 276 additional lines of c
 The tests were all added under the `core/broadleaf-profile/src/test/java/org/broadleafcommerce/profile/core/service/`
 directory and can be found on [GitHub](https://github.com/aapowers/BroadleafCommerce/commit/eacda494b800a0325311d4b48594f9209d3790af).
 
-
+#### Next section: [Testable Design and Mocking](https://github.com/aapowers/BroadleafCommerce/wiki/Testable-Design-and-Mocking)

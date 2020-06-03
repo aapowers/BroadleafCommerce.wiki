@@ -80,3 +80,5 @@ available on [GitHub.](https://github.com/aapowers/BroadleafCommerce/commit/2ff1
 
 To run the tests, open the file `UserDetailsServiceImplTest.java`, right click on the class name, 
 and click `Run UserDetailsServiceImplTest`.
+
+#### Next section: [Structural Testing](https://github.com/aapowers/BroadleafCommerce/wiki/Structural-(White-Box)-Testing)
