@@ -20,7 +20,7 @@ the root of our repository. Following the very simple steps in TravisCI's
 
 Once we commit the code with the `.travis.yml` file, the first automated build begins. We can track the progress of the 
 build on the on the [TravisCI website](https://travis-ci.org/). After printing some initial build information, the
-output begins to look very similar to the output we see when we run the unit tests in PHPStorm.
+output begins to look very similar to the output we see when we run the unit tests in Intellij IDEA.
 
 When the build and tests are finished, we see the following:
 ![travisCI build success image](images/TravisBuildSuccess.png) 

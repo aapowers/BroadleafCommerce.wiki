@@ -10,7 +10,7 @@ Our functional tests might not end up running every line of code, which means th
 that cannot be exposed by our functional tests. However, with structural testing, we can ensure that our tests run
 every line of code (or every node or edge in a control flow graph).
 
-It is important that we do both functional testing and structural testing on our application, Structural testing 
+It is important that we do both functional testing and structural testing on our application. Structural testing 
 can find faults that are never executed with functional testing alone, and functional testing can find 
 unimplemented requirements that are not found by structural testing alone.
 

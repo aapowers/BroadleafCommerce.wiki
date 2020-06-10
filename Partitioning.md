@@ -89,7 +89,4 @@ To run the tests, open the file `AddressServiceImplTest.java`, right click on th
 and click `Run AddressServiceImplTest`:
 ![run parition test image](./images/RunPartitionTest.png)
 
-The test output will look similar to the following:
-![partition test output image](./images/PartitionTestOutput.png)
-
 #### Next Section: [Functional Models](https://github.com/aapowers/BroadleafCommerce/wiki/Functional-Models)

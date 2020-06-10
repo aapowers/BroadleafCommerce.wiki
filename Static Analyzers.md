@@ -24,7 +24,7 @@ The Google Checks console display is slightly different from the Sun Checks disp
 Regardless of Google Checks or Sun Checks, the Checkstyle console provides a list of each error organized by file.
 Double-clicking on the error opens the file to the line of code that is causing the issue.
 
-Before analysing these in more detail, we will first look at another static analyzer.
+Before analyzing these in more detail, we will first look at another static analyzer.
 
 ### SpotBugs
 SpotBugs only found 4 errors in 122 classes. All four errors looked very similar and were of medium confidence.
